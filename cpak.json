@@ -4,7 +4,7 @@
   "name": "Rosalie's Mupen GUI",
   "description": "Play Nintendo 64 games with a graphical frontend.",
   "version": "0.9.0",
-  "image": "ghcr.io/containerpak/rmg@sha256:ae6134e425fa97636070af973ac446add3ac33b2752c288190b5833c68e0ead4",
+  "image": "ghcr.io/containerpak/rmg@sha256:18ec0a898cacadce90cc8f7f0deec588c971d5f699571585fa01d2634ab91c10",
   "binaries": [
     "/usr/bin/rmg"
   ],
